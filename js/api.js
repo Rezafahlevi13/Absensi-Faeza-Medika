@@ -7,7 +7,7 @@
  * - Jika API_BASE_URL diisi → semua request dikirim ke Google Apps Script
  */
 
-const API_BASE_URL = 'https://script.google.com/macros/s/AKfycbydULh28oPhoLCDSb0-b299xOtVDa6wHA417NpZhq_Vz5NNgAOJ92v1OV4TEUDJk3Lf/exec'; // Kosongkan untuk mode localStorage, isi dengan URL Web App GAS
+const API_BASE_URL = 'https://script.google.com/macros/s/AKfycby85Tviab_vmx9mO76DFJpWkXy3rkEq_TH9TTa__1lXF2hX9BgT-ELR3wayzmZMZbti/exec'; // Kosongkan untuk mode localStorage, isi dengan URL Web App GAS
 
 const api = {
 
